@@ -48,6 +48,49 @@
     background:var(--card);border:1px solid var(--line);border-radius:999px;
     padding:9px 16px;font-size:.9rem;color:var(--emerald2);white-space:nowrap;
   }
+  .head-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .user-chip{
+    display:flex;align-items:center;gap:10px;background:var(--card);
+    border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 16px;
+  }
+  .user-chip .uavatar{
+    width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;
+    font-weight:800;color:#dff5ea;background:linear-gradient(140deg,var(--emerald-deep),var(--slate-deep));
+  }
+  .user-chip .uwho{line-height:1.35;min-width:0}
+  .user-chip .uwho b{display:block;font-size:.9rem;white-space:nowrap}
+  .user-chip .uwho span{display:block;color:var(--muted);font-size:.78rem;direction:ltr;text-align:right;white-space:nowrap}
+  .user-chip .btn{border-radius:999px}
+
+  /* ---------- صفحه ورود ---------- */
+  #login-screen{
+    min-height:100vh;display:grid;place-items:center;padding:26px 16px;
+    padding-bottom:max(26px, env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  #login-screen[hidden],#app-wrap[hidden]{display:none!important}
+  .login-card{
+    width:100%;max-width:440px;background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line2);border-radius:22px;padding:34px 30px 28px;
+    box-shadow:0 24px 60px rgba(0,0,0,.45);animation:fade .3s ease;
+  }
+  .login-card .mark{
+    width:64px;height:64px;border-radius:18px;display:grid;place-items:center;margin:0 auto 16px;
+    background:linear-gradient(140deg,var(--emerald-deep),var(--slate-deep));
+    border:1px solid var(--line2);box-shadow:var(--shadow);
+  }
+  .login-card h1{font-size:1.45rem;margin:0;text-align:center;line-height:1.4}
+  .login-card .login-sub{color:var(--muted);text-align:center;margin:8px 0 24px;line-height:1.9;font-size:.93rem}
+  .login-card label.f{flex:none;margin-bottom:14px}
+  .login-card input[type=email]{direction:ltr;text-align:left}
+  .login-card input.invalid{border-color:var(--rose)}
+  .login-error{
+    display:none;background:rgba(244,63,94,.12);border:1px solid #5b2432;color:#fda4af;
+    border-radius:11px;padding:11px 14px;font-size:.9rem;line-height:1.8;margin-bottom:14px;
+  }
+  .login-error.show{display:block}
+  .login-card .btn.primary{width:100%;padding:14px;font-size:1.02rem;border-radius:13px}
+  .login-note{color:var(--faint);font-size:.83rem;line-height:1.9;text-align:center;margin:18px 0 0}
+  @media(max-width:480px){.login-card{padding:28px 20px 22px}}
 
   /* ---------- ناوبری ---------- */
   nav.tabs{
@@ -96,7 +139,7 @@
   .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
   .row>*{min-width:0}
   label.f{display:flex;flex-direction:column;gap:6px;font-size:.85rem;color:var(--muted);flex:1 1 160px}
-  input[type=text],input[type=search],input[type=date],select,textarea{
+  input[type=text],input[type=email],input[type=search],input[type=date],select,textarea{
     background:#0a1a14;border:1px solid var(--line);border-radius:11px;
     padding:11px 13px;min-height:44px;width:100%;
   }
@@ -243,7 +286,7 @@
   #print-area{display:none}
   @media print{
     body{background:#fff;color:#111;padding:0}
-    .wrap,nav.tabs,#toast,.overlay{display:none!important}
+    .wrap,nav.tabs,#toast,.overlay,#login-screen{display:none!important}
     #print-area{display:block;font-family:Tahoma,sans-serif;padding:10px}
     #print-area h1{font-size:18px;text-align:center;margin:0 0 4px}
     #print-area .p-sub{text-align:center;color:#444;font-size:12px;margin-bottom:16px}
@@ -255,7 +298,28 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+
+<!-- صفحه ورود -->
+<div id="login-screen">
+  <form class="login-card" id="login-form" novalidate>
+    <div class="mark" aria-hidden="true">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M4 12.5l5 5L20 6.5" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <h1>پنل مدیریت حاضر و غایب</h1>
+    <p class="login-sub">برای ورود، نام و ایمیل خود را وارد کنید.<br />هر فرد با ایمیل خودش وارد می‌شود و کلاس‌ها و دانش‌آموزان خودش را می‌بیند.</p>
+    <div class="login-error" id="login-error" role="alert"></div>
+    <label class="f">نام و نام خانوادگی
+      <input type="text" id="login-name" placeholder="مثلاً: علی رضایی" autocomplete="name" />
+    </label>
+    <label class="f">ایمیل
+      <input type="email" id="login-email" placeholder="name@example.com" autocomplete="email" inputmode="email" />
+    </label>
+    <button type="submit" class="btn primary" id="login-submit">ورود به پنل</button>
+    <p class="login-note">اطلاعات هر ایمیل جداگانه روی همین دستگاه ذخیره می‌شود؛ با خروج از حساب، داده‌ها پاک نمی‌شوند و دفعه‌ی بعد با همان ایمیل برمی‌گردند.</p>
+  </form>
+</div>
+
+<div class="wrap" id="app-wrap" hidden>
 
   <header class="top">
     <div class="brand">
@@ -267,7 +331,14 @@
         <p>ثبت حضور کلاس، گزارش و تاریخچه در یک جا</p>
       </div>
     </div>
-    <div class="today-chip" id="today-chip"></div>
+    <div class="head-actions">
+      <div class="today-chip" id="today-chip"></div>
+      <div class="user-chip">
+        <div class="uavatar" id="user-avatar" aria-hidden="true"></div>
+        <div class="uwho"><b id="user-name"></b><span id="user-email"></span></div>
+        <button class="btn small ghost" id="logout-btn">خروج / تغییر کاربر</button>
+      </div>
+    </div>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="بخش‌های پنل">
@@ -446,7 +517,7 @@
     </div>
     <div class="card">
       <h2>پشتیبان‌گیری و انتقال</h2>
-      <p class="sub">داده‌ها در همین مرورگر ذخیره می‌شوند. برای انتقال به دستگاه دیگر، فایل پشتیبان بگیرید و آنجا بازیابی کنید.</p>
+      <p class="sub">داده‌های حساب شما در همین مرورگر ذخیره می‌شوند. برای انتقال به دستگاه دیگر، فایل پشتیبان بگیرید و آنجا با همان ایمیل بازیابی کنید.</p>
       <div class="row">
         <button class="btn slate" id="backup-export">دانلود فایل پشتیبان</button>
         <label class="btn" style="cursor:pointer">بازیابی از فایل
@@ -476,18 +547,39 @@
 
 <script>
 "use strict";
-/* ================= داده و ذخیره‌سازی ================= */
-var LS_KEY = "attendance-panel-v1";
-var state = load();
-function load(){
+/* ================= داده و ذخیره‌سازی (جدا برای هر ایمیل) ================= */
+var LS_PREFIX = "attendance-panel-v1:";
+var LS_LEGACY = "attendance-panel-v1";
+var LS_LAST_USER = "attendance-panel-last-user";
+var currentUser = null;
+var state = { classes:[], students:[], records:{} };
+function storageKey(email){ return LS_PREFIX + email; }
+function parseState(raw){
   try{
-    var raw = localStorage.getItem(LS_KEY);
-    if(raw){ var d = JSON.parse(raw);
-      if(d && Array.isArray(d.classes) && Array.isArray(d.students) && d.records) return d; }
+    var d = JSON.parse(raw);
+    if(d && Array.isArray(d.classes) && Array.isArray(d.students) && d.records) return d;
+  }catch(e){}
+  return null;
+}
+function loadFor(email){
+  var own = null;
+  try{ own = parseState(localStorage.getItem(storageKey(email))); }catch(e){}
+  if(own) return own;
+  /* انتقال داده‌های نسخه‌ی قبل از ورود با ایمیل، فقط برای اولین ورود */
+  try{
+    var legacy = parseState(localStorage.getItem(LS_LEGACY));
+    if(legacy){
+      localStorage.setItem(storageKey(email), JSON.stringify(legacy));
+      localStorage.removeItem(LS_LEGACY);
+      return legacy;
+    }
   }catch(e){}
   return { classes:[], students:[], records:{} };
 }
-function save(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){} }
+function save(){
+  if(!currentUser) return;
+  try{ localStorage.setItem(storageKey(currentUser.email), JSON.stringify(state)); }catch(e){}
+}
 function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,8); }
 function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){
   return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
@@ -1149,11 +1241,74 @@ document.getElementById("backup-import").addEventListener("change",function(){
 });
 document.getElementById("wipe-all").addEventListener("click",function(){
   openModal("حذف همه‌ی داده‌ها",
-    "همه‌ی کلاس‌ها، دانش‌آموزان و ثبت‌های حضور برای همیشه حذف می‌شوند. مطمئن هستید؟",
+    "همه‌ی کلاس‌ها، دانش‌آموزان و ثبت‌های حضور حساب شما برای همیشه حذف می‌شوند؛ داده‌های ایمیل‌های دیگر دست‌نخورده می‌مانند. مطمئن هستید؟",
     "بله، همه حذف شود",function(){
       state={classes:[],students:[],records:{}};
       save(); renderAll(); toast("همه‌ی داده‌ها حذف شد.");
     });
+});
+
+/* ================= ورود با ایمیل ================= */
+function lastUser(){
+  try{
+    var d = JSON.parse(localStorage.getItem(LS_LAST_USER));
+    if(d && d.email) return d;
+  }catch(e){}
+  return null;
+}
+function prefillLogin(){
+  var last = lastUser();
+  if(last){
+    document.getElementById("login-name").value = last.name || "";
+    document.getElementById("login-email").value = last.email || "";
+  }
+}
+function loginError(msg, fieldId){
+  var box = document.getElementById("login-error");
+  box.textContent = msg;
+  box.classList.add("show");
+  ["login-name","login-email"].forEach(function(id){
+    document.getElementById(id).classList.toggle("invalid", id === fieldId);
+  });
+  if(fieldId) document.getElementById(fieldId).focus();
+}
+document.getElementById("login-form").addEventListener("submit", function(e){
+  e.preventDefault();
+  var name = document.getElementById("login-name").value.trim();
+  var email = document.getElementById("login-email").value.trim().toLowerCase();
+  if(name.length < 2){
+    loginError("لطفاً نام و نام خانوادگی خود را وارد کنید.", "login-name");
+    return;
+  }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+    loginError("ایمیل واردشده درست نیست؛ آن را به شکل name@example.com وارد کنید.", "login-email");
+    return;
+  }
+  document.getElementById("login-error").classList.remove("show");
+  ["login-name","login-email"].forEach(function(id){
+    document.getElementById(id).classList.remove("invalid");
+  });
+  currentUser = { name:name, email:email };
+  state = loadFor(email);
+  try{ localStorage.setItem(LS_LAST_USER, JSON.stringify(currentUser)); }catch(err){}
+  document.getElementById("user-name").textContent = name;
+  document.getElementById("user-email").textContent = email;
+  document.getElementById("user-avatar").textContent = name.charAt(0);
+  document.getElementById("login-screen").hidden = true;
+  document.getElementById("app-wrap").hidden = false;
+  attDate = todayKey(); attStatusFilter = "";
+  switchView("dashboard");
+  toast("خوش آمدید، " + name + "!");
+});
+document.getElementById("logout-btn").addEventListener("click", function(){
+  save();
+  currentUser = null;
+  state = { classes:[], students:[], records:{} };
+  document.getElementById("app-wrap").hidden = true;
+  document.getElementById("login-screen").hidden = false;
+  prefillLogin();
+  document.getElementById("login-email").focus();
+  toast("خارج شدید؛ داده‌های شما حفظ شده است.");
 });
 
 /* ================= راه‌اندازی ================= */
@@ -1164,7 +1319,12 @@ function renderAll(){
   renderReport();
   renderHistory();
 }
-renderAll();
+/* آخرین ایمیل فقط برای راحتی از قبل پر می‌شود؛ ورود همیشه با تأیید کاربر است. */
+prefillLogin();
+if(document.getElementById("login-email").value)
+  document.getElementById("login-submit").focus();
+else
+  document.getElementById("login-name").focus();
 </script>
 </body>
 </html>
