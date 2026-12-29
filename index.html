@@ -8,8 +8,8 @@
 <title>پنل مدیریت حاضر و غایب</title>
 <style>
   :root{
-    --bg:#081310; --bg2:#0b1a16; --card:#0f211c; --card2:#12281f;
-    --line:#1d3a30; --line2:#27503f;
+    --bg:#010403; --bg2:#040a08; --card:#08120e; --card2:#0b1913;
+    --line:#163026; --line2:#23483a;
     --ink:#e8f4ee; --muted:#93b3a4; --faint:#62806f;
     --emerald:#10b981; --emerald2:#34d399; --emerald-deep:#065f46;
     --slate:#5f8296; --slate2:#8fb0c2; --slate-deep:#2c4757;
@@ -23,8 +23,8 @@
     margin:0; color:var(--ink);
     font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","DejaVu Sans",sans-serif;
     background:
-      radial-gradient(900px 480px at 85% -10%, rgba(16,185,129,.16), transparent 60%),
-      radial-gradient(800px 520px at 0% 0%, rgba(95,130,150,.18), transparent 55%),
+      radial-gradient(900px 480px at 85% -10%, rgba(16,185,129,.13), transparent 60%),
+      radial-gradient(800px 520px at 0% 0%, rgba(95,130,150,.15), transparent 55%),
       linear-gradient(180deg,var(--bg2),var(--bg) 340px);
     min-height:100vh;
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
@@ -94,7 +94,7 @@
 
   /* ---------- ناوبری ---------- */
   nav.tabs{
-    display:flex;gap:6px;flex-wrap:wrap;background:rgba(15,33,28,.75);
+    display:flex;gap:6px;flex-wrap:wrap;background:rgba(3,8,6,.88);
     border:1px solid var(--line);border-radius:999px;padding:6px;margin-bottom:20px;
     position:sticky;top:10px;z-index:20;backdrop-filter:blur(8px);
   }
@@ -131,7 +131,7 @@
   .stat{position:relative;overflow:hidden}
   .stat .num{font-size:2rem;font-weight:800;line-height:1.1}
   .stat .lbl{color:var(--muted);font-size:.88rem;margin-top:2px}
-  .stat .bar{height:6px;border-radius:99px;background:#0a1a14;margin-top:12px;overflow:hidden}
+  .stat .bar{height:6px;border-radius:99px;background:#030907;margin-top:12px;overflow:hidden}
   .stat .bar i{display:block;height:100%;border-radius:99px;transition:width .5s ease}
   .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:7px;vertical-align:middle}
 
@@ -140,19 +140,19 @@
   .row>*{min-width:0}
   label.f{display:flex;flex-direction:column;gap:6px;font-size:.85rem;color:var(--muted);flex:1 1 160px}
   input[type=text],input[type=email],input[type=search],input[type=date],select,textarea{
-    background:#0a1a14;border:1px solid var(--line);border-radius:11px;
+    background:#030907;border:1px solid var(--line);border-radius:11px;
     padding:11px 13px;min-height:44px;width:100%;
   }
   textarea{min-height:110px;resize:vertical;line-height:1.9}
   input::placeholder,textarea::placeholder{color:var(--faint)}
   input:focus,select:focus,textarea:focus{border-color:var(--emerald);outline:none}
   .btn{
-    border:1px solid var(--line2);background:#143026;color:var(--ink);
+    border:1px solid var(--line2);background:#0c2118;color:var(--ink);
     border-radius:11px;padding:11px 18px;font-weight:600;min-height:44px;
     display:inline-flex;align-items:center;gap:8px;justify-content:center;
     transition:background .15s,transform .1s;white-space:nowrap;
   }
-  .btn:hover{background:#1a3d2f}
+  .btn:hover{background:#123025}
   .btn:active{transform:scale(.98)}
   .btn.primary{border:0;color:#04241a;background:linear-gradient(135deg,var(--emerald2),var(--emerald))}
   .btn.primary:hover{filter:brightness(1.07)}
@@ -164,13 +164,13 @@
   .btn.ghost:hover{color:var(--ink)}
   .icon-btn{
     width:42px;height:42px;flex:none;border-radius:11px;border:1px solid var(--line);
-    background:#0a1a14;color:var(--muted);font-size:1.05rem;display:grid;place-items:center;
+    background:#030907;color:var(--muted);font-size:1.05rem;display:grid;place-items:center;
   }
   .icon-btn:hover{color:var(--ink);border-color:var(--line2)}
 
   .chips{display:flex;flex-wrap:wrap;gap:8px}
   .chip{
-    border:1px solid var(--line);background:#0a1a14;color:var(--muted);
+    border:1px solid var(--line);background:#030907;color:var(--muted);
     border-radius:999px;padding:9px 16px;min-height:40px;font-size:.9rem;font-weight:600;
   }
   .chip.on{color:#04241a;background:var(--emerald2);border-color:transparent}
@@ -179,7 +179,7 @@
   /* ---------- ردیف دانش‌آموز ---------- */
   .student{
     display:flex;flex-wrap:wrap;align-items:center;gap:12px;
-    background:#0c1e17;border:1px solid var(--line);border-radius:14px;
+    background:#060f0b;border:1px solid var(--line);border-radius:14px;
     padding:13px 15px;margin-bottom:10px;transition:border-color .15s;
   }
   .student:hover{border-color:var(--line2)}
@@ -193,7 +193,7 @@
   .student .who span{color:var(--muted);font-size:.82rem}
   .status-btns{display:flex;gap:7px;flex-wrap:wrap}
   .st-btn{
-    border:1.5px solid var(--line);background:#0a1a14;color:var(--muted);
+    border:1.5px solid var(--line);background:#030907;color:var(--muted);
     border-radius:11px;padding:10px 15px;min-height:44px;font-weight:700;font-size:.92rem;
     display:inline-flex;align-items:center;gap:7px;transition:all .15s;
   }
@@ -215,22 +215,22 @@
   .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px}
   table{width:100%;border-collapse:collapse;font-size:.93rem;min-width:560px}
   th,td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
-  th{background:#0a1a14;color:var(--muted);font-weight:600;font-size:.85rem}
+  th{background:#030907;color:var(--muted);font-weight:600;font-size:.85rem}
   tr:last-child td{border-bottom:0}
   tbody tr:hover{background:rgba(16,185,129,.05)}
   .pct{display:inline-flex;align-items:center;gap:9px}
-  .pct .track{width:74px;height:7px;border-radius:99px;background:#0a1a14;overflow:hidden;display:inline-block}
+  .pct .track{width:74px;height:7px;border-radius:99px;background:#030907;overflow:hidden;display:inline-block}
   .pct .track i{display:block;height:100%;background:linear-gradient(90deg,var(--slate),var(--emerald2));border-radius:99px}
   .badge{display:inline-block;padding:3px 11px;border-radius:999px;font-size:.8rem;font-weight:700}
-  .badge.present{background:rgba(16,185,129,.16);color:var(--emerald2)}
+  .badge.present{background:rgba(16,185,129,.13);color:var(--emerald2)}
   .badge.absent{background:rgba(244,63,94,.15);color:#fda4af}
   .badge.late{background:rgba(245,158,11,.15);color:#fcd34d}
   .badge.excused{background:rgba(56,189,248,.14);color:#7dd3fc}
-  .badge.none{background:#16281f;color:var(--faint)}
+  .badge.none{background:#0d1b15;color:var(--faint)}
 
   .empty{
     text-align:center;padding:44px 20px;color:var(--muted);
-    border:1.5px dashed var(--line2);border-radius:var(--radius);background:rgba(15,33,28,.5);
+    border:1.5px dashed var(--line2);border-radius:var(--radius);background:rgba(4,10,8,.6);
   }
   .empty .big{font-size:2.4rem;margin-bottom:10px}
   .empty h3{color:var(--ink);margin:0 0 6px}
@@ -246,7 +246,7 @@
 
   .hist-item{
     display:flex;flex-wrap:wrap;align-items:center;gap:12px;
-    background:#0c1e17;border:1px solid var(--line);border-radius:14px;
+    background:#060f0b;border:1px solid var(--line);border-radius:14px;
     padding:14px 16px;margin-bottom:10px;
   }
   .hist-item .when{flex:1 1 180px}
@@ -258,13 +258,13 @@
   #toast{
     position:fixed;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
     right:50%;transform:translate(50%,20px);z-index:60;opacity:0;pointer-events:none;
-    background:#0e2a20;border:1px solid var(--emerald-deep);color:var(--ink);
+    background:#06160f;border:1px solid var(--emerald-deep);color:var(--ink);
     padding:13px 22px;border-radius:13px;box-shadow:var(--shadow);font-weight:600;
     transition:opacity .25s,transform .25s;max-width:92vw;text-align:center;
   }
   #toast.show{opacity:1;transform:translate(50%,0)}
   .overlay{
-    position:fixed;inset:0;background:rgba(3,10,8,.72);z-index:50;
+    position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:50;
     display:none;place-items:center;padding:18px;backdrop-filter:blur(3px);
   }
   .overlay.show{display:grid}
@@ -279,21 +279,121 @@
 
   .hint{color:var(--faint);font-size:.84rem;line-height:1.9}
   .sep{height:1px;background:var(--line);margin:18px 0}
-  .progress-line{height:9px;border-radius:99px;background:#0a1a14;overflow:hidden;margin-top:10px}
+  .progress-line{height:9px;border-radius:99px;background:#030907;overflow:hidden;margin-top:10px}
   .progress-line i{display:block;height:100%;background:linear-gradient(90deg,var(--emerald),var(--emerald2));border-radius:99px;transition:width .5s}
+
+  /* ---------- هشدار غیبت زیاد ---------- */
+  .warn-card{border-color:#5b2432;background:linear-gradient(180deg,#170b10,#0d0709)}
+  .warn-card h2{color:#fda4af}
+  .warn-row{
+    display:flex;flex-wrap:wrap;align-items:center;gap:12px;
+    background:rgba(244,63,94,.07);border:1px solid #4a1f2b;border-radius:13px;
+    padding:12px 15px;margin-bottom:9px;
+  }
+  .warn-row:last-child{margin-bottom:0}
+  .warn-count{
+    flex:none;min-width:52px;text-align:center;border-radius:11px;padding:7px 10px;
+    background:rgba(244,63,94,.16);color:#fda4af;font-weight:800;line-height:1.3;
+  }
+  .warn-count small{display:block;font-size:.72rem;font-weight:600}
+
+  /* ---------- دسته‌بندی دلیل ---------- */
+  .reason-wrap{flex:1 1 100%;display:flex;flex-direction:column;gap:9px}
+  .reason-cats{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+  .reason-cats .rc-label{color:var(--muted);font-size:.85rem}
+  .rc-chip{
+    border:1.5px solid var(--line);background:#030907;color:var(--muted);
+    border-radius:999px;padding:8px 15px;min-height:38px;font-size:.88rem;font-weight:700;
+    transition:all .15s;
+  }
+  .rc-chip:hover{color:var(--ink)}
+  .rc-chip.on{background:rgba(95,130,150,.28);border-color:var(--slate2);color:#dbeaf2}
+
+  /* ---------- تقویم ماهانه ---------- */
+  .cal-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+  .cal-title{font-size:1.2rem;font-weight:800;min-width:170px;text-align:center}
+  .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin-top:16px}
+  .cal-dow{text-align:center;color:var(--slate2);font-size:.84rem;font-weight:700;padding:4px 0;min-width:0;overflow:hidden}
+  .cal-day{
+    position:relative;text-align:right;border:1px solid var(--line);background:#050c09;
+    border-radius:13px;padding:10px;min-height:86px;color:var(--ink);min-width:0;overflow:hidden;
+    display:flex;flex-direction:column;gap:5px;transition:border-color .15s,background .15s;
+  }
+  .cal-day:hover{border-color:var(--emerald)}
+  .cal-day.blank{border:0;background:transparent;pointer-events:none}
+  .cal-day .dnum{font-weight:800;font-size:1.05rem;line-height:1}
+  .cal-day .dmeta{color:var(--muted);font-size:.76rem;line-height:1.7}
+  .cal-day.has-records{background:linear-gradient(180deg,rgba(16,185,129,.13),rgba(5,12,9,.4))}
+  .cal-day.has-absent{background:linear-gradient(180deg,rgba(244,63,94,.12),rgba(5,12,9,.4))}
+  .cal-day.today{border-color:var(--emerald2);box-shadow:0 0 0 1px var(--emerald2) inset}
+  .cal-day.selected{border-color:var(--slate2);box-shadow:0 0 0 1px var(--slate2) inset}
+  .cal-day.future{opacity:.45}
+  .cal-day .abs-badge{
+    align-self:flex-start;background:rgba(244,63,94,.18);color:#fda4af;
+    border-radius:999px;padding:2px 10px;font-size:.76rem;font-weight:800;
+  }
+  .cal-day .ok-badge{
+    align-self:flex-start;background:rgba(16,185,129,.16);color:var(--emerald2);
+    border-radius:999px;padding:2px 10px;font-size:.76rem;font-weight:800;
+  }
+  @media(max-width:640px){
+    nav.tabs{position:static}
+    .cal-grid{gap:5px}
+    .cal-day{min-height:68px;padding:7px;border-radius:10px}
+    .cal-day .dnum{font-size:.95rem}
+    .cal-day .dmeta{display:none}
+    .cal-day .abs-badge,.cal-day .ok-badge{font-size:.68rem;padding:1px 7px}
+    .cal-dow{font-size:.72rem}
+  }
+
+  /* ---------- گزارش ماهانه و جزئیات ---------- */
+  .month-row{
+    display:flex;flex-wrap:wrap;align-items:center;gap:12px;
+    background:#060f0b;border:1px solid var(--line);border-radius:13px;
+    padding:12px 15px;margin-bottom:9px;
+  }
+  .month-row .who{flex:1 1 160px;min-width:130px}
+  .month-row .who b{display:block}
+  .month-row .who span{color:var(--muted);font-size:.82rem}
+  .month-row .pct{min-width:150px}
+  .detail-item{
+    display:flex;flex-wrap:wrap;align-items:center;gap:11px;
+    background:#060f0b;border:1px solid var(--line);border-radius:13px;
+    padding:12px 15px;margin-bottom:9px;
+  }
+  .detail-item .who{flex:1 1 170px;min-width:130px}
+  .detail-item .who b{display:block}
+  .detail-item .who span{color:var(--muted);font-size:.83rem}
+  .btn:disabled{opacity:.42;cursor:not-allowed}
+  .btn:disabled:hover{background:#0c2118}
 
   /* ---------- چاپ ---------- */
   #print-area{display:none}
+  #print-area.show{
+    display:block;position:fixed;inset:0;z-index:70;overflow:auto;
+    background:rgba(0,0,0,.82);padding:22px 14px;
+    padding-bottom:max(22px, env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  .print-toolbar{
+    max-width:900px;margin:0 auto 12px;display:flex;flex-wrap:wrap;gap:10px;
+    align-items:center;justify-content:space-between;color:var(--ink);
+  }
+  .print-toolbar p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.9}
+  .print-sheet{
+    max-width:900px;margin:0 auto;background:#fff;color:#111;border-radius:14px;
+    padding:26px 22px;font-family:Tahoma,sans-serif;
+  }
+  .print-sheet h1{font-size:19px;text-align:center;margin:0 0 4px}
+  .print-sheet .p-sub{text-align:center;color:#444;font-size:12.5px;margin-bottom:16px}
+  .print-sheet table{min-width:0;font-size:12.5px}
+  .print-sheet th{background:#e7f2ec;color:#123;border:1px solid #bbb}
+  .print-sheet td{border:1px solid #bbb;color:#111}
+  .print-sheet .badge{background:none!important;color:#111;padding:0}
   @media print{
     body{background:#fff;color:#111;padding:0}
-    .wrap,nav.tabs,#toast,.overlay,#login-screen{display:none!important}
-    #print-area{display:block;font-family:Tahoma,sans-serif;padding:10px}
-    #print-area h1{font-size:18px;text-align:center;margin:0 0 4px}
-    #print-area .p-sub{text-align:center;color:#444;font-size:12px;margin-bottom:16px}
-    #print-area table{min-width:0;font-size:12px}
-    #print-area th{background:#e7f2ec;color:#123;border:1px solid #bbb}
-    #print-area td{border:1px solid #bbb;color:#111}
-    #print-area .badge{background:none!important;color:#111;padding:0}
+    .wrap,nav.tabs,#toast,.overlay,#login-screen,.print-toolbar{display:none!important}
+    #print-area{display:block!important;position:static;background:#fff;padding:0;overflow:visible}
+    .print-sheet{max-width:none;border-radius:0;padding:10px}
   }
 </style>
 </head>
@@ -344,6 +444,7 @@
   <nav class="tabs" role="tablist" aria-label="بخش‌های پنل">
     <button data-view="dashboard" class="on">داشبورد</button>
     <button data-view="attendance">ثبت حضور</button>
+    <button data-view="calendar">تقویم</button>
     <button data-view="students">دانش‌آموزان</button>
     <button data-view="report">گزارش</button>
     <button data-view="history">تاریخچه</button>
@@ -354,6 +455,7 @@
     <div id="dash-empty"></div>
     <div id="dash-main">
       <div class="grid cols4" id="dash-stats"></div>
+      <div id="dash-warning"></div>
       <div class="grid cols2">
         <div class="card">
           <h2>وضعیت امروز</h2>
@@ -394,6 +496,7 @@
           <input type="date" id="att-date-input" aria-label="انتخاب تاریخ" />
         </div>
         <div class="row">
+          <button class="btn small" id="undo-btn" disabled title="بازگرداندن آخرین تغییر وضعیت (Ctrl+Z)">↩ بازگشت</button>
           <button class="btn small" id="mark-all-present">همه حاضر</button>
           <button class="btn small ghost" id="clear-day">پاک‌کردن روز</button>
         </div>
@@ -412,6 +515,31 @@
       <p class="hint" id="att-progress-text" style="margin:8px 0 0"></p>
     </div>
     <div id="att-list"></div>
+  </section>
+
+  <!-- تقویم ماهانه -->
+  <section class="view" id="view-calendar">
+    <div class="card">
+      <div class="cal-head">
+        <div class="date-nav">
+          <button class="icon-btn" id="cal-prev" title="ماه قبل" aria-label="ماه قبل">›</button>
+          <div class="cal-title" id="cal-title"></div>
+          <button class="icon-btn" id="cal-next" title="ماه بعد" aria-label="ماه بعد">‹</button>
+          <button class="btn small ghost" id="cal-today">ماه جاری</button>
+        </div>
+        <label class="f" style="flex:0 1 210px">کلاس
+          <select id="cal-class"></select>
+        </label>
+      </div>
+      <p class="sub" id="cal-summary" style="margin:12px 0 0"></p>
+      <div class="cal-grid" id="cal-grid"></div>
+      <div class="legend">
+        <span><span class="dot" style="background:#10b981"></span>روز ثبت‌شده بدون غایب</span>
+        <span><span class="dot" style="background:#f43f5e"></span>روز دارای غایب (عدد روی روز، تعداد غایبین است)</span>
+        <span><span class="dot" style="background:#34d399"></span>کادر سبز روشن: امروز</span>
+      </div>
+      <p class="hint" style="margin:10px 0 0">روی هر روز کلیک کنید تا به صفحه‌ی ثبت حضور همان روز بروید.</p>
+    </div>
   </section>
 
   <!-- دانش‌آموزان -->
@@ -491,6 +619,16 @@
         <label class="f">تا تاریخ
           <input type="date" id="rep-to" />
         </label>
+        <label class="f">دلیل غیبت / تأخیر
+          <select id="rep-reason">
+            <option value="">همه‌ی دلیل‌ها</option>
+            <option value="بیماری">بیماری</option>
+            <option value="مسافرت">مسافرت</option>
+            <option value="مشکل خانوادگی">مشکل خانوادگی</option>
+            <option value="سایر">سایر</option>
+            <option value="__none__">بدون دسته‌بندی</option>
+          </select>
+        </label>
         <button class="btn ghost" id="rep-reset" style="align-self:flex-end">همه‌ی روزها</button>
       </div>
       <p class="hint" id="rep-range-label" style="margin:10px 0 0"></p>
@@ -504,6 +642,33 @@
           </tr></thead>
           <tbody id="report-body"></tbody>
         </table>
+      </div>
+    </div>
+    <div class="card">
+      <div class="row" style="justify-content:space-between;gap:14px">
+        <div>
+          <h2>درصد حضور ماهانه‌ی هر دانش‌آموز</h2>
+          <p class="sub" style="margin-bottom:0" id="month-sub"></p>
+        </div>
+        <div class="date-nav">
+          <button class="icon-btn" id="month-prev" title="ماه قبل" aria-label="ماه قبل">›</button>
+          <div class="dlabel" id="month-label" style="min-width:140px"></div>
+          <button class="icon-btn" id="month-next" title="ماه بعد" aria-label="ماه بعد">‹</button>
+          <button class="btn small ghost" id="month-today">ماه جاری</button>
+        </div>
+      </div>
+      <div id="month-list" style="margin-top:16px"></div>
+    </div>
+    <div class="grid cols2">
+      <div class="card">
+        <h2>غیبت بر اساس روزهای هفته</h2>
+        <p class="sub">تعداد غیبت (غایب و موجه) در هر روز هفته، بر اساس فیلترهای بالای گزارش</p>
+        <div id="weekday-chart"></div>
+      </div>
+      <div class="card">
+        <h2>جزئیات غیبت‌ها و تأخیرها</h2>
+        <p class="sub" id="detail-sub">بر اساس فیلتر کلاس، بازه‌ی تاریخ و دلیل غیبت</p>
+        <div id="detail-list"></div>
       </div>
     </div>
   </section>
@@ -610,6 +775,37 @@ function jalaliLabel(d){ var j=jalaliOf(d);
 function jalaliShort(d){ var j=jalaliOf(d);
   return fa(j.y)+"/"+fa(pad(j.m))+"/"+fa(pad(j.d)); }
 function todayKey(){ return dateKey(new Date()); }
+function jalaliToGregorian(jy,jm,jd){
+  jy+=1595;
+  var days=-355668+(365*jy)+(Math.floor(jy/33)*8)+Math.floor(((jy%33)+3)/4)+jd
+    +((jm<7)?(jm-1)*31:((jm-7)*30)+186);
+  var gy=400*Math.floor(days/146097); days%=146097;
+  if(days>36524){ gy+=100*Math.floor(--days/36524); days%=36524; if(days>=365) days++; }
+  gy+=4*Math.floor(days/1461); days%=1461;
+  if(days>365){ gy+=Math.floor((days-1)/365); days=(days-1)%365; }
+  var gd=days+1;
+  var sal=[0,31,((gy%4===0&&gy%100!==0)||gy%400===0)?29:28,31,30,31,30,31,31,30,31,30,31];
+  var gm=0; while(gm<13&&gd>sal[gm]){ gd-=sal[gm]; gm++; }
+  return new Date(gy,gm-1,gd);
+}
+function jalaliMonthLength(jy,jm){
+  if(jm<=6) return 31;
+  if(jm<=11) return 30;
+  var a=jalaliToGregorian(jy,12,1), b=jalaliToGregorian(jy+1,1,1);
+  return Math.round((b-a)/86400000);
+}
+function jalaliMonthDays(jy,jm){
+  var first=jalaliToGregorian(jy,jm,1), len=jalaliMonthLength(jy,jm), out=[];
+  for(var i=0;i<len;i++){
+    var d=new Date(first.getFullYear(),first.getMonth(),first.getDate()+i);
+    out.push({jd:i+1,date:d,key:dateKey(d)});
+  }
+  return out;
+}
+function shiftJalaliMonth(jy,jm,n){
+  var t=(jy*12+(jm-1))+n;
+  return {y:Math.floor(t/12), m:(t%12)+1};
+}
 
 /* ================= وضعیت‌ها ================= */
 var STATUS = {
@@ -619,6 +815,14 @@ var STATUS = {
   excused:{label:"موجه", icon:"◆", color:"#38bdf8"}
 };
 var STATUS_KEYS = ["present","absent","late","excused"];
+var REASON_CATS = ["بیماری","مسافرت","مشکل خانوادگی","سایر"];
+function reasonText(rec){
+  if(!rec) return "";
+  var parts=[];
+  if(rec.reasonCat) parts.push(rec.reasonCat);
+  if(rec.reason) parts.push(rec.reason);
+  return parts.join(" — ");
+}
 
 function className(id){
   for(var i=0;i<state.classes.length;i++) if(state.classes[i].id===id) return state.classes[i].name;
@@ -727,11 +931,45 @@ function renderDashboard(){
       +'<div class="bar"><i style="width:'+pct+"%;background:"+STATUS[x.k].color+'"></i></div></div>';
   }).join("");
 
+  /* هشدار غیبت زیاد در ماه جاری شمسی */
+  var jNow=jalaliOf(new Date());
+  var monthKeys=jalaliMonthDays(jNow.y,jNow.m).map(function(x){ return x.key; });
+  var warned=state.students.map(function(s){
+    var absent=0,excused=0,late=0;
+    monthKeys.forEach(function(k){
+      var r=recordOf(k,s.id);
+      if(!r) return;
+      if(r.status==="absent") absent++;
+      else if(r.status==="excused") excused++;
+      else if(r.status==="late") late++;
+    });
+    return {student:s,absent:absent,excused:excused,late:late,total:absent+excused};
+  }).filter(function(x){ return x.total>=3; })
+    .sort(function(a,b){ return b.total-a.total || a.student.name.localeCompare(b.student.name,"fa"); });
+  var warnBox=document.getElementById("dash-warning");
+  if(warned.length){
+    warnBox.innerHTML='<div class="card warn-card"><h2>⚠ هشدار غیبت زیاد — '
+      +JMONTHS[jNow.m-1]+" "+fa(jNow.y)+"</h2>"
+      +'<p class="sub">این دانش‌آموزان در ماه جاری ۳ غیبت یا بیشتر (غایب و موجه) دارند؛ پیگیری آن‌ها پیشنهاد می‌شود.</p>'
+      +warned.map(function(x){
+        return '<div class="warn-row"><div class="avatar">'+esc(x.student.name.trim().charAt(0))+"</div>"
+          +'<div class="who" style="flex:1 1 160px"><b>'+esc(x.student.name)+"</b>"
+          +'<span style="color:var(--muted);font-size:.84rem">'+esc(className(x.student.classId))
+          +" — غایب "+fa(x.absent)+"، موجه "+fa(x.excused)
+          +(x.late?"، تأخیر "+fa(x.late):"")+"</span></div>"
+          +'<div class="warn-count">'+fa(x.total)+"<small>غیبت این ماه</small></div></div>";
+      }).join("")+"</div>";
+  }else{
+    warnBox.innerHTML='<div class="card"><h2>هشدار غیبت زیاد — '
+      +JMONTHS[jNow.m-1]+" "+fa(jNow.y)+"</h2>"
+      +'<p class="sub" style="margin-bottom:0">در ماه جاری دانش‌آموزی با ۳ غیبت یا بیشتر ندارید. ✓</p></div>';
+  }
+
   /* نمودار دایره‌ای */
   var marked=c.total-c.none;
   var R=62,C=2*Math.PI*R,off=0,segs="";
   if(marked===0){
-    segs='<circle cx="80" cy="80" r="'+R+'" fill="none" stroke="#1d3a30" stroke-width="20"/>';
+    segs='<circle cx="80" cy="80" r="'+R+'" fill="none" stroke="#163026" stroke-width="20"/>';
   }else{
     STATUS_KEYS.forEach(function(k){
       if(!c[k])return;
@@ -743,7 +981,7 @@ function renderDashboard(){
     });
     if(c.none){
       var len2=c.none/c.total*C;
-      segs+='<circle cx="80" cy="80" r="'+R+'" fill="none" stroke="#274435" stroke-width="20"'
+      segs+='<circle cx="80" cy="80" r="'+R+'" fill="none" stroke="#1c2f26" stroke-width="20"'
         +' stroke-dasharray="'+Math.max(len2-2,0)+" "+(C-len2+2)
         +'" stroke-dashoffset="'+(-off)+'" transform="rotate(-90 80 80)"/>';
     }
@@ -759,7 +997,7 @@ function renderDashboard(){
       return '<span><span class="dot" style="background:'+STATUS[k].color+'"></span>'
         +STATUS[k].label+": <b>"+fa(c[k])+"</b></span>";
     }).join("")
-    +'<span><span class="dot" style="background:#274435"></span>ثبت‌نشده: <b>'+fa(c.none)+"</b></span>";
+    +'<span><span class="dot" style="background:#1c2f26"></span>ثبت‌نشده: <b>'+fa(c.none)+"</b></span>";
 
   /* روند ۱۴ روزه */
   var days=[],i,d,key,cc;
@@ -793,7 +1031,7 @@ function renderDashboard(){
         var r=recordOf(tk,s.id);
         return '<div class="student"><div class="avatar">'+esc(s.name.trim().charAt(0))+"</div>"
           +'<div class="who"><b>'+esc(s.name)+"</b><span>"+esc(className(s.classId))
-          +(r.reason?" — دلیل: "+esc(r.reason):"")+"</span></div>"
+          +(reasonText(r)?" — دلیل: "+esc(reasonText(r)):"")+"</span></div>"
           +'<span class="badge '+r.status+'">'+STATUS[r.status].icon+" "+STATUS[r.status].label+"</span></div>";
       }).join("")
     : '<p class="hint" style="margin:0">امروز غایبی ثبت نشده است. 🎉</p>';
@@ -808,7 +1046,7 @@ document.getElementById("copy-absent").addEventListener("click",function(){
   absentees.forEach(function(s,i){
     var r=recordOf(tk,s.id);
     lines.push(fa(i+1)+". "+s.name+" ("+className(s.classId)+") — "+STATUS[r.status].label
-      +(r.reason?"، دلیل: "+r.reason:""));
+      +(reasonText(r)?", دلیل: "+reasonText(r):""));
   });
   var text=lines.join("\n");
   function done(){ toast("فهرست غایبین کپی شد."); }
@@ -881,9 +1119,16 @@ function renderAttendance(){
     }).join("");
     var reason="";
     if(r&&(r.status==="absent"||r.status==="excused"||r.status==="late")){
-      reason='<div class="reason-row"><span class="reason-tag">دلیل:</span>'
-        +'<input type="text" data-reason="'+s.id+'" placeholder="دلیل غیبت یا تأخیر (اختیاری)…" value="'
-        +esc(r.reason||"")+'" /></div>';
+      var cats=REASON_CATS.map(function(cat){
+        var on=r.reasonCat===cat;
+        return '<button class="rc-chip'+(on?" on":"")+'" data-reason-cat="'+cat
+          +'" data-sid="'+s.id+'" aria-pressed="'+!!on+'">'+cat+"</button>";
+      }).join("");
+      reason='<div class="reason-wrap">'
+        +'<div class="reason-cats"><span class="rc-label">دسته‌بندی دلیل:</span>'+cats+"</div>"
+        +'<div class="reason-row"><span class="reason-tag">توضیح:</span>'
+        +'<input type="text" data-reason="'+s.id+'" placeholder="توضیح بیشتر (اختیاری)…" value="'
+        +esc(r.reason||"")+'" /></div></div>';
     }
     return '<div class="student"><div class="avatar">'+esc(s.name.trim().charAt(0))+"</div>"
       +'<div class="who"><b>'+esc(s.name)+"</b><span>"+esc(className(s.classId))+"</span></div>"
@@ -901,14 +1146,71 @@ function renderAttendance(){
       if(rec){ rec.reason=inp.value.trim(); save(); toast("دلیل ذخیره شد."); }
     });
   });
+  box.querySelectorAll("[data-reason-cat]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var rec=dayRecords(attDate)[b.dataset.sid];
+      if(!rec) return;
+      rec.reasonCat = rec.reasonCat===b.dataset.reasonCat ? "" : b.dataset.reasonCat;
+      save(); renderAttendance();
+      toast(rec.reasonCat ? "دلیل: "+rec.reasonCat : "دسته‌بندی دلیل برداشته شد.");
+    });
+  });
 }
+/* ================= بازگشت (Undo) ================= */
+var undoStack=[];
+function snapshotRec(key,sid){
+  var r=recordOf(key,sid);
+  return r?{status:r.status,reason:r.reason||"",reasonCat:r.reasonCat||""}:null;
+}
+function pushUndo(entry){
+  undoStack.push(entry);
+  if(undoStack.length>60) undoStack.shift();
+  updateUndoBtn();
+}
+function updateUndoBtn(){
+  var b=document.getElementById("undo-btn");
+  if(b) b.disabled=!undoStack.length;
+}
+function restoreRec(key,sid,prev){
+  if(prev){
+    if(!state.records[key]) state.records[key]={};
+    state.records[key][sid]={status:prev.status,reason:prev.reason||"",reasonCat:prev.reasonCat||""};
+  }else if(state.records[key]){
+    delete state.records[key][sid];
+    if(!Object.keys(state.records[key]).length) delete state.records[key];
+  }
+}
+function doUndo(){
+  var entry=undoStack.pop();
+  updateUndoBtn();
+  if(!entry){ toast("تغییری برای بازگشت وجود ندارد."); return; }
+  entry.items.forEach(function(it){ restoreRec(entry.date,it.sid,it.prev); });
+  attDate=entry.date;
+  save(); renderAll();
+  toast("بازگشت انجام شد: "+entry.label);
+}
+document.getElementById("undo-btn").addEventListener("click",doUndo);
+document.addEventListener("keydown",function(e){
+  if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&(e.key==="z"||e.key==="Z")){
+    var t=e.target;
+    if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT")) return;
+    if(!currentUser) return;
+    e.preventDefault(); doUndo();
+  }
+});
+
 function setStatus(sid,status){
+  var prev=snapshotRec(attDate,sid);
+  var stu=state.students.find(function(x){ return x.id===sid; });
+  pushUndo({date:attDate,items:[{sid:sid,prev:prev}],
+    label:"وضعیت "+(stu?stu.name:"دانش‌آموز")+" در "+jalaliShort(parseKey(attDate))});
   if(!state.records[attDate]) state.records[attDate]={};
   var cur=state.records[attDate][sid];
   if(cur&&cur.status===status){
     delete state.records[attDate][sid]; /* کلیک دوباره = لغو ثبت */
   }else{
-    state.records[attDate][sid]={status:status,reason:(cur&&cur.reason)||""};
+    state.records[attDate][sid]={status:status,
+      reason:(cur&&cur.reason)||"",reasonCat:(cur&&cur.reasonCat)||""};
   }
   if(!Object.keys(state.records[attDate]).length) delete state.records[attDate];
   save(); renderAttendance();
@@ -930,10 +1232,14 @@ document.getElementById("att-class").addEventListener("change",renderAttendance)
 document.getElementById("mark-all-present").addEventListener("click",function(){
   var list=filterByClass(state.students,document.getElementById("att-class").value);
   if(!list.length){ toast("دانش‌آموزی در این کلاس نیست."); return; }
+  var changed=list.filter(function(s){ return !recordOf(attDate,s.id); });
+  if(!changed.length){ toast("همه از قبل ثبت شده‌اند."); return; }
+  pushUndo({date:attDate,
+    items:changed.map(function(s){ return {sid:s.id,prev:null}; }),
+    label:"«همه حاضر» در "+jalaliShort(parseKey(attDate))});
   if(!state.records[attDate]) state.records[attDate]={};
-  list.forEach(function(s){
-    if(!state.records[attDate][s.id])
-      state.records[attDate][s.id]={status:"present",reason:""};
+  changed.forEach(function(s){
+    state.records[attDate][s.id]={status:"present",reason:"",reasonCat:""};
   });
   save(); renderAttendance(); toast("همه‌ی ثبت‌نشده‌ها «حاضر» شدند.");
 });
@@ -942,10 +1248,77 @@ document.getElementById("clear-day").addEventListener("click",function(){
   openModal("پاک‌کردن ثبت این روز",
     "همه‌ی ثبت‌های "+jalaliLabel(parseKey(attDate))+" حذف می‌شود. ادامه می‌دهید؟",
     "بله، پاک شود",function(){
+      pushUndo({date:attDate,
+        items:Object.keys(state.records[attDate]||{}).map(function(sid){
+          return {sid:sid,prev:snapshotRec(attDate,sid)};
+        }),
+        label:"پاک‌کردن ثبت "+jalaliShort(parseKey(attDate))});
       delete state.records[attDate]; save(); renderAttendance();
-      toast("ثبت‌های این روز پاک شد.");
+      toast("ثبت‌های این روز پاک شد. با دکمه‌ی بازگشت قابل برگرداندن است.");
     });
 });
+/* ================= تقویم ماهانه شمسی ================= */
+var calY=null, calM=null;
+function renderCalendar(){
+  if(calY===null){ var j=jalaliOf(new Date()); calY=j.y; calM=j.m; }
+  fillClassSelect(document.getElementById("cal-class"),true);
+  document.getElementById("cal-title").textContent=JMONTHS[calM-1]+" "+fa(calY);
+  var students=filterByClass(state.students,document.getElementById("cal-class").value);
+  var days=jalaliMonthDays(calY,calM);
+  var tk=todayKey();
+  var recordedDays=0,totalAbsent=0,pctSum=0;
+  var cells=days.map(function(x){
+    var c=countsFor(x.key,students);
+    var has=Object.keys(dayRecords(x.key)).length>0 && (c.total-c.none)>0;
+    var absent=c.absent+c.excused;
+    var pct=c.total?Math.round((c.present+c.late)/c.total*100):0;
+    if(has){ recordedDays++; totalAbsent+=absent; pctSum+=pct; }
+    return {x:x,c:c,has:has,absent:absent,pct:pct};
+  });
+  document.getElementById("cal-summary").textContent = recordedDays
+    ? fa(recordedDays)+" روز ثبت‌شده در این ماه — میانگین حضور "+fa(Math.round(pctSum/recordedDays))
+      +"٪ — مجموع غیبت "+fa(totalAbsent)+" نفر-روز"
+    : "در این ماه هنوز روزی ثبت نشده است.";
+  var dows=["شنبه","یکشنبه","دوشنبه","سه‌شنبه","چهارشنبه","پنجشنبه","جمعه"];
+  var html=dows.map(function(d){ return '<div class="cal-dow">'+d+"</div>"; }).join("");
+  var offset=(days[0].date.getDay()+1)%7; /* شروع هفته از شنبه */
+  for(var i=0;i<offset;i++) html+='<div class="cal-day blank" aria-hidden="true"></div>';
+  html+=cells.map(function(cell){
+    var x=cell.x,c=cell.c;
+    var cls="cal-day"+(cell.has?" has-records":"")+(cell.has&&cell.absent?" has-absent":"")
+      +(x.key===tk?" today":"")+(x.key===attDate?" selected":"")+(x.key>tk?" future":"");
+    var badge="";
+    if(cell.has&&cell.absent) badge='<span class="abs-badge">غایب: '+fa(cell.absent)+"</span>";
+    else if(cell.has) badge='<span class="ok-badge">بدون غایب ✓</span>';
+    var meta=cell.has
+      ? '<span class="dmeta">حاضر '+fa(c.present)+" · تأخیر "+fa(c.late)
+        +"<br />حضور "+fa(cell.pct)+"٪</span>"
+      : '<span class="dmeta">ثبت نشده</span>';
+    return '<button type="button" class="'+cls+'" data-cal-day="'+x.key+'"'
+      +' title="'+esc(jalaliLabel(x.date))+(cell.has?" — غایب "+fa(cell.absent)+" نفر":"")+'">'
+      +'<span class="dnum">'+fa(x.jd)+"</span>"+badge+meta+"</button>";
+  }).join("");
+  var grid=document.getElementById("cal-grid");
+  grid.innerHTML=html;
+  grid.querySelectorAll("[data-cal-day]").forEach(function(b){
+    b.addEventListener("click",function(){
+      attDate=b.dataset.calDay; attStatusFilter="";
+      switchView("attendance");
+      toast("ثبت حضور "+jalaliLabel(parseKey(attDate)));
+    });
+  });
+}
+document.getElementById("cal-prev").addEventListener("click",function(){
+  var s=shiftJalaliMonth(calY,calM,-1); calY=s.y; calM=s.m; renderCalendar();
+});
+document.getElementById("cal-next").addEventListener("click",function(){
+  var s=shiftJalaliMonth(calY,calM,1); calY=s.y; calM=s.m; renderCalendar();
+});
+document.getElementById("cal-today").addEventListener("click",function(){
+  var j=jalaliOf(new Date()); calY=j.y; calM=j.m; renderCalendar();
+});
+document.getElementById("cal-class").addEventListener("change",renderCalendar);
+
 /* ================= کلاس‌ها و دانش‌آموزان ================= */
 function renderStudents(){
   fillClassSelect(document.getElementById("new-student-class"),false);
@@ -1080,14 +1453,79 @@ document.getElementById("stu-search").addEventListener("input",renderStudents);
 document.getElementById("stu-class-filter").addEventListener("change",renderStudents);
 
 /* ================= گزارش ================= */
+function reasonMatches(rec,filter){
+  if(!filter) return true;
+  if(filter==="__none__") return !rec.reasonCat;
+  return rec.reasonCat===filter;
+}
 function reportRows(){
   var list=filterByClass(state.students,document.getElementById("rep-class").value);
   var from=document.getElementById("rep-from").value;
   var to=document.getElementById("rep-to").value;
+  var reasonFilter=document.getElementById("rep-reason").value;
   var keys=Object.keys(state.records).filter(function(k){
     return (!from||k>=from)&&(!to||k<=to);
   }).sort();
-  return sortedStudents(list).map(function(s){
+  var rows=sortedStudents(list).map(function(s){
+    var r={student:s,days:0,present:0,absent:0,late:0,excused:0,reasonMatch:0};
+    keys.forEach(function(k){
+      var rec=recordOf(k,s.id);
+      if(rec&&STATUS[rec.status]){
+        r.days++; r[rec.status]++;
+        if(rec.status!=="present"&&reasonMatches(rec,reasonFilter)) r.reasonMatch++;
+      }
+    });
+    r.pct=r.days?Math.round((r.present+r.late)/r.days*100):null;
+    return r;
+  });
+  if(reasonFilter) rows=rows.filter(function(r){ return r.reasonMatch>0; });
+  return rows;
+}
+function renderReport(){
+  fillClassSelect(document.getElementById("rep-class"),true);
+  var from=document.getElementById("rep-from").value;
+  var to=document.getElementById("rep-to").value;
+  var reasonFilter=document.getElementById("rep-reason").value;
+  document.getElementById("rep-range-label").textContent =
+    ((from||to)
+      ? "بازه: "+(from?jalaliLabel(parseKey(from)):"ابتدا")+" تا "+(to?jalaliLabel(parseKey(to)):"امروز")
+      : "بازه: همه‌ی روزهای ثبت‌شده")
+    +(reasonFilter
+      ? " — فقط دانش‌آموزان دارای غیبت/تأخیر با دلیل «"
+        +(reasonFilter==="__none__"?"بدون دسته‌بندی":reasonFilter)+"»"
+      : "");
+  var rows=reportRows();
+  var body=document.getElementById("report-body");
+  if(!rows.length){
+    body.innerHTML='<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:26px">'
+      +(reasonFilter?"موردی با این دلیل در بازه‌ی انتخابی پیدا نشد.":"دانش‌آموزی برای گزارش وجود ندارد.")
+      +"</td></tr>";
+  }else{
+    body.innerHTML=rows.map(function(r){
+      var pct=r.pct===null?"—":fa(r.pct)+"٪";
+      var w=r.pct===null?0:r.pct;
+      var note=reasonFilter
+        ? '<br /><span style="color:var(--slate2);font-size:.8rem">'+fa(r.reasonMatch)
+          +" مورد با دلیل انتخابی</span>"
+        : "";
+      return "<tr><td><b>"+esc(r.student.name)+"</b>"+note+"</td><td>"+esc(className(r.student.classId))
+        +"</td><td>"+fa(r.days)+"</td><td>"+fa(r.present)+"</td><td>"+fa(r.absent)
+        +"</td><td>"+fa(r.late)+"</td><td>"+fa(r.excused)+"</td>"
+        +'<td><span class="pct"><span class="track"><i style="width:'+w+'%"></i></span>'+pct+"</span></td></tr>";
+    }).join("");
+  }
+  renderMonthlyReport();
+  renderWeekdayChart();
+  renderDetailList();
+}
+/* درصد حضور ماهانه‌ی هر دانش‌آموز */
+var repMonthY=null, repMonthM=null;
+function renderMonthlyReport(){
+  if(repMonthY===null){ var j=jalaliOf(new Date()); repMonthY=j.y; repMonthM=j.m; }
+  document.getElementById("month-label").textContent=JMONTHS[repMonthM-1]+" "+fa(repMonthY);
+  var list=filterByClass(state.students,document.getElementById("rep-class").value);
+  var keys=jalaliMonthDays(repMonthY,repMonthM).map(function(x){ return x.key; });
+  var rows=sortedStudents(list).map(function(s){
     var r={student:s,days:0,present:0,absent:0,late:0,excused:0};
     keys.forEach(function(k){
       var rec=recordOf(k,s.id);
@@ -1095,38 +1533,127 @@ function reportRows(){
     });
     r.pct=r.days?Math.round((r.present+r.late)/r.days*100):null;
     return r;
+  }).sort(function(a,b){
+    if(a.pct===null&&b.pct===null) return a.student.name.localeCompare(b.student.name,"fa");
+    if(a.pct===null) return 1;
+    if(b.pct===null) return -1;
+    return a.pct-b.pct;
   });
-}
-function renderReport(){
-  fillClassSelect(document.getElementById("rep-class"),true);
-  var from=document.getElementById("rep-from").value;
-  var to=document.getElementById("rep-to").value;
-  document.getElementById("rep-range-label").textContent =
-    (from||to)
-      ? "بازه: "+(from?jalaliLabel(parseKey(from)):"ابتدا")+" تا "+(to?jalaliLabel(parseKey(to)):"امروز")
-      : "بازه: همه‌ی روزهای ثبت‌شده";
-  var rows=reportRows();
-  var body=document.getElementById("report-body");
+  var recorded=keys.filter(function(k){ return state.records[k]; }).length;
+  document.getElementById("month-sub").textContent=
+    JMONTHS[repMonthM-1]+" "+fa(repMonthY)+" — "+fa(recorded)+" روز ثبت‌شده؛ کمترین درصد حضور در بالای فهرست است.";
+  var box=document.getElementById("month-list");
   if(!rows.length){
-    body.innerHTML='<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:26px">'
-      +"دانش‌آموزی برای گزارش وجود ندارد.</td></tr>";
+    box.innerHTML='<p class="hint" style="margin:0">دانش‌آموزی برای نمایش وجود ندارد.</p>';
     return;
   }
-  body.innerHTML=rows.map(function(r){
+  box.innerHTML=rows.map(function(r){
     var pct=r.pct===null?"—":fa(r.pct)+"٪";
     var w=r.pct===null?0:r.pct;
-    return "<tr><td><b>"+esc(r.student.name)+"</b></td><td>"+esc(className(r.student.classId))
-      +"</td><td>"+fa(r.days)+"</td><td>"+fa(r.present)+"</td><td>"+fa(r.absent)
-      +"</td><td>"+fa(r.late)+"</td><td>"+fa(r.excused)+"</td>"
-      +'<td><span class="pct"><span class="track"><i style="width:'+w+'%"></i></span>'+pct+"</span></td></tr>";
+    var absentTotal=r.absent+r.excused;
+    var warn=absentTotal>=3
+      ? ' <span class="badge absent">⚠ '+fa(absentTotal)+" غیبت</span>" : "";
+    return '<div class="month-row"><div class="avatar">'+esc(r.student.name.trim().charAt(0))+"</div>"
+      +'<div class="who"><b>'+esc(r.student.name)+warn+"</b><span>"
+      +esc(className(r.student.classId))+" — "+fa(r.days)+" روز ثبت‌شده · حاضر "+fa(r.present)
+      +" · غایب "+fa(r.absent)+" · تأخیر "+fa(r.late)+" · موجه "+fa(r.excused)+"</span></div>"
+      +'<span class="pct"><span class="track" style="width:110px"><i style="width:'+w+'%"></i></span><b>'
+      +pct+"</b></span></div>";
   }).join("");
 }
-["rep-class","rep-from","rep-to"].forEach(function(id){
+document.getElementById("month-prev").addEventListener("click",function(){
+  var s=shiftJalaliMonth(repMonthY,repMonthM,-1); repMonthY=s.y; repMonthM=s.m; renderMonthlyReport();
+});
+document.getElementById("month-next").addEventListener("click",function(){
+  var s=shiftJalaliMonth(repMonthY,repMonthM,1); repMonthY=s.y; repMonthM=s.m; renderMonthlyReport();
+});
+document.getElementById("month-today").addEventListener("click",function(){
+  var j=jalaliOf(new Date()); repMonthY=j.y; repMonthM=j.m; renderMonthlyReport();
+});
+
+/* نمودار غیبت بر اساس روزهای هفته */
+function renderWeekdayChart(){
+  var list=filterByClass(state.students,document.getElementById("rep-class").value);
+  var from=document.getElementById("rep-from").value;
+  var to=document.getElementById("rep-to").value;
+  var reasonFilter=document.getElementById("rep-reason").value;
+  var names=["شنبه","یکشنبه","دوشنبه","سه‌شنبه","چهارشنبه","پنجشنبه","جمعه"];
+  var absent=[0,0,0,0,0,0,0], late=[0,0,0,0,0,0,0];
+  Object.keys(state.records).forEach(function(k){
+    if((from&&k<from)||(to&&k>to)) return;
+    var idx=(parseKey(k).getDay()+1)%7; /* شنبه = ۰ */
+    list.forEach(function(s){
+      var rec=recordOf(k,s.id);
+      if(!rec||!reasonMatches(rec,reasonFilter)) return;
+      if(rec.status==="absent"||rec.status==="excused") absent[idx]++;
+      else if(rec.status==="late") late[idx]++;
+    });
+  });
+  var max=Math.max.apply(null,absent.concat(late).concat([1]));
+  var W=520,H=210,base=168,bw=34,gap=(W-7*bw)/6,bars="";
+  names.forEach(function(name,i){
+    var x0=i*(bw+gap);
+    var ha=absent[i]?Math.max(absent[i]/max*128,5):0;
+    var hl=late[i]?Math.max(late[i]/max*128,5):0;
+    if(ha) bars+='<rect x="'+x0+'" y="'+(base-ha)+'" width="'+(bw/2-2)+'" height="'+ha
+      +'" rx="5" fill="#f43f5e"><title>'+name+" — غیبت "+fa(absent[i])+"</title></rect>"
+      +'<text x="'+(x0+bw/4-1)+'" y="'+(base-ha-6)+'" text-anchor="middle" fill="#fda4af" font-size="11" font-weight="700">'
+      +fa(absent[i])+"</text>";
+    if(hl) bars+='<rect x="'+(x0+bw/2+2)+'" y="'+(base-hl)+'" width="'+(bw/2-2)+'" height="'+hl
+      +'" rx="5" fill="#f59e0b"><title>'+name+" — تأخیر "+fa(late[i])+"</title></rect>"
+      +'<text x="'+(x0+3*bw/4+1)+'" y="'+(base-hl-6)+'" text-anchor="middle" fill="#fcd34d" font-size="11" font-weight="700">'
+      +fa(late[i])+"</text>";
+    if(!ha&&!hl) bars+='<rect x="'+x0+'" y="'+(base-3)+'" width="'+bw+'" height="3" rx="2" fill="#163026"/>';
+    bars+='<text x="'+(x0+bw/2)+'" y="'+(base+20)+'" text-anchor="middle" fill="#93b3a4" font-size="11">'
+      +name+"</text>";
+  });
+  document.getElementById("weekday-chart").innerHTML=
+    '<svg viewBox="0 0 '+W+" "+H+'" width="100%" role="img" aria-label="نمودار غیبت بر اساس روزهای هفته">'
+    +bars+"</svg>"
+    +'<div class="legend" style="margin-top:2px">'
+    +'<span><span class="dot" style="background:#f43f5e"></span>غیبت (غایب و موجه)</span>'
+    +'<span><span class="dot" style="background:#f59e0b"></span>تأخیر</span></div>';
+}
+
+/* جزئیات غیبت‌ها و تأخیرها با فیلتر دلیل و بازه */
+function renderDetailList(){
+  var list=filterByClass(state.students,document.getElementById("rep-class").value);
+  var from=document.getElementById("rep-from").value;
+  var to=document.getElementById("rep-to").value;
+  var reasonFilter=document.getElementById("rep-reason").value;
+  var items=[];
+  Object.keys(state.records).sort().reverse().forEach(function(k){
+    if((from&&k<from)||(to&&k>to)) return;
+    sortedStudents(list).forEach(function(s){
+      var rec=recordOf(k,s.id);
+      if(rec&&rec.status!=="present"&&reasonMatches(rec,reasonFilter))
+        items.push({key:k,student:s,rec:rec});
+    });
+  });
+  document.getElementById("detail-sub").textContent=
+    fa(items.length)+" مورد — بر اساس فیلتر کلاس، بازه‌ی تاریخ و دلیل غیبت"
+    +(items.length>60?" (۶۰ مورد اخیر نمایش داده می‌شود)":"");
+  var box=document.getElementById("detail-list");
+  if(!items.length){
+    box.innerHTML='<p class="hint" style="margin:0">با این فیلترها موردی پیدا نشد.</p>';
+    return;
+  }
+  box.innerHTML=items.slice(0,60).map(function(it){
+    return '<div class="detail-item"><div class="who"><b>'+esc(it.student.name)+"</b><span>"
+      +jalaliLabel(parseKey(it.key))+" · "+esc(className(it.student.classId))
+      +(reasonText(it.rec)?" · دلیل: "+esc(reasonText(it.rec)):" · بدون دلیل")+"</span></div>"
+      +'<span class="badge '+it.rec.status+'">'+STATUS[it.rec.status].icon+" "
+      +STATUS[it.rec.status].label+"</span></div>";
+  }).join("");
+}
+
+["rep-class","rep-from","rep-to","rep-reason"].forEach(function(id){
   document.getElementById(id).addEventListener("change",renderReport);
 });
 document.getElementById("rep-reset").addEventListener("click",function(){
   document.getElementById("rep-from").value="";
   document.getElementById("rep-to").value="";
+  document.getElementById("rep-reason").value="";
   renderReport();
 });
 function downloadBlob(blob,filename){
@@ -1146,12 +1673,12 @@ document.getElementById("export-csv").addEventListener("click",function(){
   });
   /* جزئیات روزانه */
   lines.push(""); lines.push("جزئیات روزانه");
-  lines.push("تاریخ شمسی,نام دانش‌آموز,کلاس,وضعیت,دلیل");
+  lines.push("تاریخ شمسی,نام دانش‌آموز,کلاس,وضعیت,دسته‌بندی دلیل,توضیح دلیل");
   Object.keys(state.records).sort().forEach(function(k){
     sortedStudents(state.students).forEach(function(s){
       var rec=recordOf(k,s.id);
       if(rec) lines.push([jalaliShort(parseKey(k)),s.name,className(s.classId),
-        STATUS[rec.status].label,rec.reason||""]
+        STATUS[rec.status].label,rec.reasonCat||"",rec.reason||""]
         .map(function(v){ return '"'+String(v).replace(/"/g,'""')+'"'; }).join(","));
     });
   });
@@ -1166,8 +1693,11 @@ document.getElementById("print-report").addEventListener("click",function(){
   var range=(from||to)
     ? (from?jalaliLabel(parseKey(from)):"ابتدا")+" تا "+(to?jalaliLabel(parseKey(to)):"امروز")
     : "همه‌ی روزهای ثبت‌شده";
-  document.getElementById("print-area").innerHTML=
-    "<h1>گزارش حضور و غیاب</h1>"
+  var area=document.getElementById("print-area");
+  area.innerHTML=
+    '<div class="print-toolbar"><p>پیش‌نمایش گزارش — برای چاپ یا ذخیره به صورت PDF، از منوی مرورگر گزینه‌ی «چاپ» را بزنید؛ فقط همین گزارش چاپ می‌شود.</p>'
+    +'<button class="btn" id="print-close">بستن پیش‌نمایش</button></div>'
+    +'<div class="print-sheet"><h1>گزارش حضور و غیاب</h1>'
     +'<div class="p-sub">بازه: '+esc(range)+" — تاریخ چاپ: "+esc(jalaliLabel(new Date()))+"</div>"
     +"<table><thead><tr><th>ردیف</th><th>دانش‌آموز</th><th>کلاس</th><th>روز ثبت‌شده</th>"
     +"<th>حاضر</th><th>غایب</th><th>تأخیر</th><th>موجه</th><th>درصد حضور</th></tr></thead><tbody>"
@@ -1177,8 +1707,14 @@ document.getElementById("print-report").addEventListener("click",function(){
           +"</td><td>"+fa(r.absent)+"</td><td>"+fa(r.late)+"</td><td>"+fa(r.excused)
           +"</td><td>"+(r.pct===null?"—":fa(r.pct)+"٪")+"</td></tr>";
       }).join("")
-    +"</tbody></table>";
-  window.print();
+    +"</tbody></table></div>";
+  area.classList.add("show");
+  document.getElementById("print-close").addEventListener("click",function(){
+    area.classList.remove("show");
+  });
+});
+document.getElementById("print-area").addEventListener("click",function(e){
+  if(e.target===this) this.classList.remove("show");
 });
 
 /* ================= تاریخچه و پشتیبان ================= */
@@ -1297,12 +1833,14 @@ document.getElementById("login-form").addEventListener("submit", function(e){
   document.getElementById("login-screen").hidden = true;
   document.getElementById("app-wrap").hidden = false;
   attDate = todayKey(); attStatusFilter = "";
+  undoStack = []; calY = null; calM = null; repMonthY = null; repMonthM = null;
   switchView("dashboard");
   toast("خوش آمدید، " + name + "!");
 });
 document.getElementById("logout-btn").addEventListener("click", function(){
   save();
   currentUser = null;
+  undoStack = [];
   state = { classes:[], students:[], records:{} };
   document.getElementById("app-wrap").hidden = true;
   document.getElementById("login-screen").hidden = false;
@@ -1315,9 +1853,11 @@ document.getElementById("logout-btn").addEventListener("click", function(){
 function renderAll(){
   renderDashboard();
   renderAttendance();
+  renderCalendar();
   renderStudents();
   renderReport();
   renderHistory();
+  updateUndoBtn();
 }
 /* آخرین ایمیل فقط برای راحتی از قبل پر می‌شود؛ ورود همیشه با تأیید کاربر است. */
 prefillLogin();
